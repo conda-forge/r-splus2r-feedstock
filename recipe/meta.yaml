@@ -3,7 +3,7 @@
 
 package:
   name: r-splus2r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: splus2R_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: e7b0ea5672c5480424b056f3c30edc7858f868d3e2d7f5a3593e17fed5bfeb24
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
